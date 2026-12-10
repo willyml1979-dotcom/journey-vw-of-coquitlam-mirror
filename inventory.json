@@ -1,7 +1,7 @@
 {
   "dealership": "Journey Vw Of Coquitlam",
-  "generated_at": "2026-11-18T14:08:29",
-  "vehicle_count": 96,
+  "generated_at": "2026-12-10T00:45:10",
+  "vehicle_count": 109,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -30,19 +30,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "BMW X3 2017 for salein Coquitlam",
-      "vin": "5UXWX7C3XH0U43870",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/add84cd1b1d6.html",
+      "name": "Audi Q5 2017 for salein Coquitlam",
+      "vin": "WA1L2AFP0HA003028",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/ba1d701bf645.html",
       "condition": "used",
-      "price": 21384.0,
+      "price": 18999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Tiguan 2017 for salein Coquitlam",
-      "vin": "WVGNV7AX9HK033389",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/13a9d2aaefb0.html",
+      "name": "Hyundai Tucson 2017 for salein Coquitlam",
+      "vin": "KM8J2CA4XHU447629",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/ec1c0133f13f.html",
       "condition": "used",
-      "price": 11937.0,
+      "price": 13995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Golf 2017 for salein Coquitlam",
+      "vin": "3VW217AU9HM021516",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/951e2c26b53f.html",
+      "condition": "used",
+      "price": 18995.0,
       "price_currency": "CAD"
     },
     {
@@ -54,11 +62,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus IS 2019 for salein Coquitlam",
-      "vin": "JTHC81D25K5036651",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/b6e5f4ac5045.html",
+      "name": "Volkswagen Jetta 2019 for salein Coquitlam",
+      "vin": "3VWN57BU3KM014181",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/1076ec6f1362.html",
       "condition": "used",
-      "price": 29998.0,
+      "price": 14999.0,
       "price_currency": "CAD"
     },
     {
@@ -86,19 +94,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Seltos 2021 for salein Coquitlam",
-      "vin": "KNDETCA29M7149339",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/7d80810bbb61.html",
-      "condition": "used",
-      "price": 22490.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Volkswagen Atlas 2021 for salein Coquitlam",
       "vin": "1V2BR2CA3MC573525",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/8134f8adac13.html",
       "condition": "used",
-      "price": 30574.0,
+      "price": 30291.0,
       "price_currency": "CAD"
     },
     {
@@ -106,7 +106,15 @@
       "vin": "3VV2B7AX0MM049730",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/ac6440eccd84.html",
       "condition": "used",
-      "price": 21991.0,
+      "price": 21599.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q4 E-tron 2022 for salein Coquitlam",
+      "vin": "WA1M2AFZ4NP033969",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/136d01862201.html",
+      "condition": "used",
+      "price": 35999.0,
       "price_currency": "CAD"
     },
     {
@@ -114,15 +122,7 @@
       "vin": "KM8S5DA1XNU025833",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/5d255608f23b.html",
       "condition": "used",
-      "price": 26130.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Nissan Sentra 2022 for salein Coquitlam",
-      "vin": "3N1AB8DV1NY250799",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/ae6c32913768.html",
-      "condition": "used",
-      "price": 16999.0,
+      "price": 27189.0,
       "price_currency": "CAD"
     },
     {
@@ -130,7 +130,7 @@
       "vin": "WP1AA2AY1NDA07362",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/ff1fc536d785.html",
       "condition": "used",
-      "price": 61999.0,
+      "price": 59985.0,
       "price_currency": "CAD"
     },
     {
@@ -138,7 +138,15 @@
       "vin": "7SAYGDEFXNF445604",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/67ea2bfcc7a3.html",
       "condition": "used",
-      "price": 41110.0,
+      "price": 40699.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Atlas 2022 for salein Coquitlam",
+      "vin": "1V2FR2CA0NC544440",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/246b7109a10c.html",
+      "condition": "used",
+      "price": 35999.0,
       "price_currency": "CAD"
     },
     {
@@ -166,11 +174,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Golf GTI 2023 for salein Coquitlam",
-      "vin": "WVWJA7CD7PW212779",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/dc191008db6c.html",
+      "name": "Volkswagen Taos 2023 for salein Coquitlam",
+      "vin": "3VVEX7B26PM377174",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/06e82d5fbe40.html",
       "condition": "used",
-      "price": 31556.0,
+      "price": 23174.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Blazer EV 2024 for salein Coquitlam",
+      "vin": "3GNKDBRJ2RS242032",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/0084f845b1d3.html",
+      "condition": "used",
+      "price": 37995.0,
       "price_currency": "CAD"
     },
     {
@@ -203,14 +219,6 @@
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/8e04f022609f.html",
       "condition": "used",
       "price": 44914.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volkswagen Golf R 2024 for salein Coquitlam",
-      "vin": "WVWEB7CDXRW181111",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/a6fd17348353.html",
-      "condition": "used",
-      "price": 44999.0,
       "price_currency": "CAD"
     },
     {
@@ -266,7 +274,7 @@
       "vin": "3VV4C7B29SM004145",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/e6fe5cafc8ff.html",
       "condition": "used",
-      "price": 35999.0,
+      "price": 33873.0,
       "price_currency": "CAD"
     },
     {
@@ -294,14 +302,69 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Volkswagen Tiguan Wolfsburg Editionin Coquitlam",
-      "vin": "WVGNV7AX9HK033389",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/468b57a5e900.html",
+      "name": "2009 Nissan Rogue Sl Awd Cvtin Coquitlam",
+      "vin": "JN8AS58V99W163966",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/811a11f63eb0.html",
+      "year": 2009,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 6500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2014 Hyundai Santa Fe Sport 2.4l Fwdin Coquitlam",
+      "vin": "5XYZT3LB5EG192398",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/97725d699913.html",
+      "year": 2014,
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "condition": "used",
+      "price": 11995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016 Volvo XC90 T5 Awd Momentum 7in Coquitlam",
+      "vin": "YV4A22PK7G1027327",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/348f07d342f0.html",
+      "year": 2016,
+      "make": "Volvo",
+      "model": "XC90",
+      "condition": "used",
+      "price": 15999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Hyundai Tucson Awd 2.0l Basein Coquitlam",
+      "vin": "KM8J2CA4XHU447629",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/68f5794e06f0.html",
+      "year": 2017,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 13995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Volkswagen Golf 5-Dr 1.8t Highlinein Coquitlam",
+      "vin": "3VW217AU9HM021516",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/0f3251b1675a.html",
       "year": 2017,
       "make": "Volkswagen",
-      "model": "Tiguan",
+      "model": "Golf",
       "condition": "used",
-      "price": 11937.0,
+      "price": 18995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Volkswagen Jetta Comfortline 1.4t 6spin Coquitlam",
+      "vin": "3VWN57BU3KM014181",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/0feb71751cac.html",
+      "year": 2019,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "used",
+      "price": 14999.0,
       "price_currency": "CAD"
     },
     {
@@ -316,6 +379,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Volkswagen Tiguan Highline 2.0t 8sp Atin Coquitlam",
+      "vin": "3VV4B7AX3LM047610",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/ed7a588e27e1.html",
+      "year": 2020,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 19199.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 Volkswagen Atlas Highline 3.6l 8sp Atin Coquitlam",
       "vin": "1V2BR2CA3MC573525",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/4be5560cc822.html",
@@ -323,7 +397,7 @@
       "make": "Volkswagen",
       "model": "Atlas",
       "condition": "used",
-      "price": 30574.0,
+      "price": 30291.0,
       "price_currency": "CAD"
     },
     {
@@ -334,7 +408,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 21991.0,
+      "price": 21599.0,
       "price_currency": "CAD"
     },
     {
@@ -346,6 +420,17 @@
       "model": "Tiguan",
       "condition": "used",
       "price": 25999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Volkswagen Atlas Execline 3.6l 8sp Atin Coquitlam",
+      "vin": "1V2FR2CA0NC544440",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/a2e43907da40.html",
+      "year": 2022,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "condition": "used",
+      "price": 35999.0,
       "price_currency": "CAD"
     },
     {
@@ -371,14 +456,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Volkswagen Golf GTI 2.0 T 7sp At Dsgin Coquitlam",
-      "vin": "WVWJA7CD7PW212779",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/be6ba114d64d.html",
+      "name": "2023 Volkswagen Taos Highline 1.5t 7sp Atin Coquitlam",
+      "vin": "3VV2X7B28PM309834",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/1cac68fb729e.html",
       "year": 2023,
       "make": "Volkswagen",
-      "model": "Golf GTI",
+      "model": "Taos",
       "condition": "used",
-      "price": 31556.0,
+      "price": 26999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Volkswagen Taos Comfortline 1.5t 8spin Coquitlam",
+      "vin": "3VVEX7B26PM377174",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/a85318465675.html",
+      "year": 2023,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used",
+      "price": 23174.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Volkswagen Atlas Execline 2.0 Tsiin Coquitlam",
+      "vin": "1V2FR2CA4RC575583",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/a31524290b7f.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "condition": "used",
+      "price": 44821.0,
       "price_currency": "CAD"
     },
     {
@@ -390,6 +497,28 @@
       "model": "Atlas",
       "condition": "used",
       "price": 38899.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Volkswagen Atlas Highline 2.0 Tsiin Coquitlam",
+      "vin": "1V2BR2CA8RC533383",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/2fadccb88f54.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "condition": "used",
+      "price": 43199.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Volkswagen Atlas Cross Sport Execline 2.0 Tsiin Coquitlam",
+      "vin": "1V2FE2CA4RC253165",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/8c6108cb4fbb.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Atlas Cross Sport",
+      "condition": "used",
+      "price": 42775.0,
       "price_currency": "CAD"
     },
     {
@@ -448,6 +577,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Volkswagen Atlas Execline 2.0 Tsiin Coquitlam",
+      "vin": "1V2FR2CA8SC514307",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/ac6321aa965b.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "condition": "used",
+      "price": 48339.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Volkswagen Atlas Cross Sport Comfortline 2.0 Tsiin Coquitlam",
       "vin": "1V2LE2CA9SC220834",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/bb41f0d462f5.html",
@@ -455,18 +595,18 @@
       "make": "Volkswagen",
       "model": "Atlas Cross Sport",
       "condition": "used",
-      "price": 41859.0,
+      "price": 41559.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volkswagen Jetta Comfortline Autoin Coquitlam",
-      "vin": "3VWSX7BU0SM001255",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/48e8de3009c6.html",
+      "name": "2025 Volkswagen Atlas Cross Sport Execline 2.0 Tsiin Coquitlam",
+      "vin": "1V2FE2CA3SC211740",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/70fa90a84ab7.html",
       "year": 2025,
       "make": "Volkswagen",
-      "model": "Jetta",
+      "model": "Atlas Cross Sport",
       "condition": "used",
-      "price": 27873.0,
+      "price": 46995.0,
       "price_currency": "CAD"
     },
     {
@@ -494,23 +634,12 @@
     {
       "name": "2025 Volkswagen Jetta Comfortline Autoin Coquitlam",
       "vin": "3VWEX7BU8SM057747",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/f9f9e7418378.html",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/104d724fc1ff.html",
       "year": 2025,
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "used",
-      "price": 28122.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volkswagen Jetta Comfortline Autoin Coquitlam",
-      "vin": "3VWSX7BU4SM108423",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/74a5e082be05.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "used",
-      "price": 26650.0,
+      "price": 26747.0,
       "price_currency": "CAD"
     },
     {
@@ -521,7 +650,18 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 35999.0,
+      "price": 33873.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volkswagen Tiguan Comfortline R-Linein Coquitlam",
+      "vin": "3VVGR7RM4SM007442",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/2d9104b18107.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 40442.0,
       "price_currency": "CAD"
     },
     {
