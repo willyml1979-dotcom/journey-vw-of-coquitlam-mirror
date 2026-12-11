@@ -1,7 +1,7 @@
 {
   "dealership": "Journey Vw Of Coquitlam",
-  "generated_at": "2026-12-10T00:45:10",
-  "vehicle_count": 109,
+  "generated_at": "2026-12-10T23:41:08",
+  "vehicle_count": 98,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -62,14 +62,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Jetta 2019 for salein Coquitlam",
-      "vin": "3VWN57BU3KM014181",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/1076ec6f1362.html",
-      "condition": "used",
-      "price": 14999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Hyundai Tucson 2020 for salein Coquitlam",
       "vin": "KM8J3CAL5LU205604",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/bd6e73599d10.html",
@@ -99,6 +91,14 @@
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/8134f8adac13.html",
       "condition": "used",
       "price": 30291.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Golf 2021 for salein Coquitlam",
+      "vin": "3VWG57AU8MM001357",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/81ad383c80a0.html",
+      "condition": "used",
+      "price": 20382.0,
       "price_currency": "CAD"
     },
     {
@@ -194,7 +194,15 @@
       "vin": "1GKS2BKT1RR283057",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/993e1c1c6224.html",
       "condition": "used",
-      "price": 72858.0,
+      "price": 71070.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Elantra 2024 for salein Coquitlam",
+      "vin": "KMHLM4DGXRU793678",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/eaf7086de3b1.html",
+      "condition": "used",
+      "price": 26395.0,
       "price_currency": "CAD"
     },
     {
@@ -202,7 +210,7 @@
       "vin": "KNDEUCAA3R7622261",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/28e8a249670d.html",
       "condition": "used",
-      "price": 24601.0,
+      "price": 23579.0,
       "price_currency": "CAD"
     },
     {
@@ -210,7 +218,7 @@
       "vin": "1V2LR2CA7RC569988",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/376644dfd5a3.html",
       "condition": "used",
-      "price": 38899.0,
+      "price": 36888.0,
       "price_currency": "CAD"
     },
     {
@@ -226,7 +234,7 @@
       "vin": "3VVFB7AXXRM063207",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/ee1c3a0895c5.html",
       "condition": "used",
-      "price": 27762.0,
+      "price": 25999.0,
       "price_currency": "CAD"
     },
     {
@@ -242,7 +250,7 @@
       "vin": "1FMUK8HH6SGB87111",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/fdd24928c623.html",
       "condition": "used",
-      "price": 54854.0,
+      "price": 52999.0,
       "price_currency": "CAD"
     },
     {
@@ -250,7 +258,7 @@
       "vin": "1V2FR2CA8SC514307",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/ef58089fc451.html",
       "condition": "used",
-      "price": 49622.0,
+      "price": 48339.0,
       "price_currency": "CAD"
     },
     {
@@ -258,7 +266,7 @@
       "vin": "1V2LE2CA9SC220834",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/605c8ec7dfea.html",
       "condition": "used",
-      "price": 41859.0,
+      "price": 41559.0,
       "price_currency": "CAD"
     },
     {
@@ -290,7 +298,7 @@
       "vin": "WA1ACBF70TD001443",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/06303ca73286.html",
       "condition": "used",
-      "price": 58389.0,
+      "price": 56999.0,
       "price_currency": "CAD"
     },
     {
@@ -324,17 +332,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Volvo XC90 T5 Awd Momentum 7in Coquitlam",
-      "vin": "YV4A22PK7G1027327",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/348f07d342f0.html",
-      "year": 2016,
-      "make": "Volvo",
-      "model": "XC90",
-      "condition": "used",
-      "price": 15999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Hyundai Tucson Awd 2.0l Basein Coquitlam",
       "vin": "KM8J2CA4XHU447629",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/68f5794e06f0.html",
@@ -354,17 +351,6 @@
       "model": "Golf",
       "condition": "used",
       "price": 18995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Volkswagen Jetta Comfortline 1.4t 6spin Coquitlam",
-      "vin": "3VWN57BU3KM014181",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/0feb71751cac.html",
-      "year": 2019,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "used",
-      "price": 14999.0,
       "price_currency": "CAD"
     },
     {
@@ -398,6 +384,17 @@
       "model": "Atlas",
       "condition": "used",
       "price": 30291.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Volkswagen Golf 5-Dr 1.4t Highlinein Coquitlam",
+      "vin": "3VWG57AU8MM001357",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/80de966de332.html",
+      "year": 2021,
+      "make": "Volkswagen",
+      "model": "Golf",
+      "condition": "used",
+      "price": 20382.0,
       "price_currency": "CAD"
     },
     {
@@ -496,7 +493,7 @@
       "make": "Volkswagen",
       "model": "Atlas",
       "condition": "used",
-      "price": 38899.0,
+      "price": 36888.0,
       "price_currency": "CAD"
     },
     {
@@ -529,7 +526,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 34345.0,
+      "price": 32849.0,
       "price_currency": "CAD"
     },
     {
@@ -540,7 +537,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 28912.0,
+      "price": 27912.0,
       "price_currency": "CAD"
     },
     {
@@ -551,7 +548,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 27762.0,
+      "price": 25999.0,
       "price_currency": "CAD"
     },
     {
@@ -562,7 +559,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 28964.0,
+      "price": 27972.0,
       "price_currency": "CAD"
     },
     {
@@ -585,6 +582,17 @@
       "model": "Atlas",
       "condition": "used",
       "price": 48339.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volkswagen Atlas Execline 2.0 Tsiin Coquitlam",
+      "vin": "1V2FR2CA6SC539190",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/used/845995c23b67.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "condition": "used",
+      "price": 51995.0,
       "price_currency": "CAD"
     },
     {
@@ -617,7 +625,7 @@
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "used",
-      "price": 32999.0,
+      "price": 28997.0,
       "price_currency": "CAD"
     },
     {
@@ -698,39 +706,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Volkswagen Jetta Comfortline Autoin Coquitlam",
-      "vin": "3VWEW7BU3TM050855",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/f27ec28d8866.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "new",
-      "price": 33145.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Volkswagen Jetta Comfortline Autoin Coquitlam",
-      "vin": "3VWEW7BU5TM057354",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/80888b1f1951.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "new",
-      "price": 33145.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Volkswagen Jetta Trendline Autoin Coquitlam",
-      "vin": "3VWCW7BU2TM067797",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/1b84b3b71f9d.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "new",
-      "price": 31145.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Volkswagen Jetta Trendline Autoin Coquitlam",
       "vin": "3VWCW7BU6TM066944",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/c07f075ba078.html",
@@ -738,7 +713,7 @@
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "new",
-      "price": 31145.0,
+      "price": 30944.0,
       "price_currency": "CAD"
     },
     {
@@ -749,7 +724,7 @@
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "new",
-      "price": 31145.0,
+      "price": 30944.0,
       "price_currency": "CAD"
     },
     {
@@ -760,18 +735,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 41670.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Volkswagen Taos Comfortline Blackin Coquitlam",
-      "vin": "3VV2C7B24TM051382",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/e6fd996fde88.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "new",
-      "price": 41670.0,
+      "price": 41469.0,
       "price_currency": "CAD"
     },
     {
@@ -797,17 +761,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Volkswagen Taos Comfortline 4motionin Coquitlam",
-      "vin": "3VVVC7B27TM081439",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/5c1f8172d505.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "new",
-      "price": 41170.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Volkswagen Taos Comfortline Blackin Coquitlam",
       "vin": "3VV2C7B22TM080816",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/049d4bf26521.html",
@@ -815,7 +768,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 41670.0,
+      "price": 41469.0,
       "price_currency": "CAD"
     },
     {
@@ -826,29 +779,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 39970.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Volkswagen Tiguan Trendline 4motionin Coquitlam",
-      "vin": "3VVBR7RM5TM083070",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/201043e05946.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new",
-      "price": 41295.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Volkswagen Tiguan Trendline 4motionin Coquitlam",
-      "vin": "3VVBR7RM1TM128778",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/4403aefbd99b.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new",
-      "price": 41295.0,
+      "price": 39769.0,
       "price_currency": "CAD"
     },
     {
@@ -870,35 +801,13 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new",
-      "price": 44795.0,
+      "price": 44594.0,
       "price_currency": "CAD"
     },
     {
       "name": "New 2026 Volkswagen Tiguan Comfortline 4motionin Coquitlam",
       "vin": "3VVER7RM0TM109734",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/117f5085e2a1.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new",
-      "price": 44795.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Volkswagen Tiguan Trendline 4motionin Coquitlam",
-      "vin": "3VVBR7RM5TM096837",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/d7aa1e6b934b.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new",
-      "price": 41295.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Volkswagen Tiguan Comfortline 4motionin Coquitlam",
-      "vin": "3VVER7RM7TM170840",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/0e0adfa0e363.html",
       "year": 2026,
       "make": "Volkswagen",
       "model": "Tiguan",
@@ -914,29 +823,18 @@
       "make": "Volkswagen",
       "model": "GLI Sedanin Coquitlam",
       "condition": "new",
-      "price": 39845.0,
+      "price": 39694.0,
       "price_currency": "CAD"
     },
     {
-      "name": "New 2027 Volkswagen Jetta Comfortline Sedanin Coquitlam",
-      "vin": "3VWSW7BU3VM003248",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/27de733d4ae1.html",
+      "name": "New 2027 Volkswagen Golf GTI Auto Ltd Availin Coquitlam",
+      "vin": "WVWLA7CD4VW152773",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/08879786bd95.html",
       "year": 2027,
       "make": "Volkswagen",
-      "model": "Jetta",
+      "model": "Golf GTI",
       "condition": "new",
-      "price": 36045.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 Volkswagen Jetta Comfortline Sedanin Coquitlam",
-      "vin": "3VWSW7BU4VM003310",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/7775b109b5d2.html",
-      "year": 2027,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "new",
-      "price": 36045.0,
+      "price": 42294.0,
       "price_currency": "CAD"
     },
     {
@@ -947,18 +845,7 @@
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "new",
-      "price": 34445.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 Volkswagen Jetta Comfortline Sedanin Coquitlam",
-      "vin": "3VWSW7BUXVM002677",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/f05ee55c87f3.html",
-      "year": 2027,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "new",
-      "price": 35545.0,
+      "price": 34294.0,
       "price_currency": "CAD"
     },
     {
@@ -969,7 +856,7 @@
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "new",
-      "price": 35545.0,
+      "price": 35394.0,
       "price_currency": "CAD"
     },
     {
@@ -984,6 +871,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Volkswagen Jetta Comfortline Sedanin Coquitlam",
+      "vin": "3VWEW7BU3VM024095",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/5fab38127514.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "new",
+      "price": 33794.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Volkswagen Taos Comfortline Blackin Coquitlam",
       "vin": "3VV2D7B29VM008964",
       "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/06242dcce16a.html",
@@ -991,7 +889,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 43170.0,
+      "price": 43094.0,
       "price_currency": "CAD"
     },
     {
@@ -1002,7 +900,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 36870.0,
+      "price": 36794.0,
       "price_currency": "CAD"
     },
     {
@@ -1013,7 +911,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 43170.0,
+      "price": 43094.0,
       "price_currency": "CAD"
     },
     {
@@ -1024,18 +922,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 43170.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 Volkswagen Taos Comfortline Blackin Coquitlam",
-      "vin": "3VV2D7B2XVM024588",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/1df21ea35ad7.html",
-      "year": 2027,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "new",
-      "price": 43170.0,
+      "price": 43094.0,
       "price_currency": "CAD"
     },
     {
@@ -1046,18 +933,29 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 43170.0,
+      "price": 43094.0,
       "price_currency": "CAD"
     },
     {
-      "name": "New 2027 Volkswagen Tiguan Comfortline 4motionin Coquitlam",
-      "vin": "3VVER7RM2VM000534",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/176e7b245ad4.html",
+      "name": "New 2027 Volkswagen Taos Trendline 4motionin Coquitlam",
+      "vin": "3VV8D7B28VM031095",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/b909b08b869b.html",
       "year": 2027,
       "make": "Volkswagen",
-      "model": "Tiguan",
+      "model": "Taos",
       "condition": "new",
-      "price": 45595.0,
+      "price": 36794.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortline 4motionin Coquitlam",
+      "vin": "3VVVD7B27VM033942",
+      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/d54af6253f69.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 42094.0,
       "price_currency": "CAD"
     },
     {
@@ -1068,29 +966,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new",
-      "price": 42095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 Volkswagen Tiguan Comfortline 4motionin Coquitlam",
-      "vin": "3VVER7RM3VM000316",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/d0c1bb3286fe.html",
-      "year": 2027,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new",
-      "price": 45595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 Volkswagen Tiguan Comfortline 4motionin Coquitlam",
-      "vin": "3VVER7RM7VM008564",
-      "url": "https://willyml1979-dotcom.github.io/journey-vw-of-coquitlam-mirror/new/d2c64008e3cc.html",
-      "year": 2027,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new",
-      "price": 45595.0,
+      "price": 41894.0,
       "price_currency": "CAD"
     }
   ]
